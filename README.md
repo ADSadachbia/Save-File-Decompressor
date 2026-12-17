@@ -60,20 +60,20 @@ cp "$HOME/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/
 python3 dloop_tool.py unpack mio.dloop mio.json
 
 # 3) Inspect a field
-python3 LINUX/dloop_tool.py get mio.json permaCodeColtTunnel
+python3 dloop_tool.py get mio.json permaCodeColtTunnel
 
 # 4) Edit a numeric field (must provide the same number of values the field contains)
-python3 LINUX/dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
+python3 dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
 
 #    For other changes, edit mio.json in a text editor.
 #    Keep tabs/formatting intact and do NOT use "Format Document" — the game is picky about the format.
 #    Only change values.
 
 # 5) Repack (uses the original save as the header/base)
-python3 LINUX/dloop_tool.py pack mio.json mio.dloop new.dloop
+python3 dloop_tool.py pack mio.json mio.dloop new.dloop
 
 # 6) Verify
-python3 LINUX/dloop_tool.py verify new.dloop
+python3 dloop_tool.py verify new.dloop
 ```
 
 Then copy `new.dloop` back to your save folder as `save.dloop` **with the game closed**.
@@ -102,20 +102,20 @@ copy "%USERPROFILE%\Saved Games\Arkane Studios\Deathloop\base\savegame\<account-
 python dloop_tool.py unpack mio.dloop mio.json
 
 # 3) Inspect a field
-python WINDOWS\dloop_tool.py get mio.json permaCodeColtTunnel
+python dloop_tool.py get mio.json permaCodeColtTunnel
 
 # 4) Edit a numeric field (must provide the same number of values the field contains)
-python WINDOWS\dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
+python dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
 
 #    For other changes, edit mio.json in a text editor.
 #    Keep tabs/formatting intact and do NOT use "Format Document" — the game is picky about the format.
 #    Only change values.
 
 # 5) Repack (uses the original save as the header/base)
-python WINDOWS\dloop_tool.py pack mio.json mio.dloop new.dloop
+python dloop_tool.py pack mio.json mio.dloop new.dloop
 
 # 6) Verify
-python WINDOWS\dloop_tool.py verify new.dloop
+python dloop_tool.py verify new.dloop
 ```
 
 Then copy `new.dloop` back to your save folder as `save.dloop` **with the game closed**.
