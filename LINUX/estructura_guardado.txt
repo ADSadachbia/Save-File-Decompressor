@@ -1,0 +1,1933 @@
+ESTRUCTURA DEL GUARDADO (campos y tipos, fusionando elementos repetidos)
+======================================================================
+date  (texto)
+save  (objeto)
+  commonState  (objeto)
+    Arsenals  (lista)  [5 elementos en total]
+      character  (texto)
+      content  (objeto)
+        gameFlowProperties  (objeto)
+          exotics  (lista)  [11 elementos en total]
+          firstInfused  (lista)  [1 elementos en total]
+            arsenalId  (entero)
+            embeddedTrinket  (entero)
+            isFavorite  (sí/no)
+            isInfused  (sí/no)
+            isNewlyAcquired  (sí/no)
+            item  (entero)
+            selectedMaterial  (entero)
+            trinkets  (lista)  [3 elementos en total]
+              arsenalId  (entero)
+              trinketDecl  (entero)
+          hasAlreadyFoundCharacterTrinket  (sí/no)
+          slabsFound  (lista)  [13 elementos en total]
+        loadout  (objeto)
+          characterTrinketIds  (lista)  [20 elementos en total]
+          outfitId  (entero)
+          slots  (lista)  [40 elementos en total]
+        items  (lista)  [724 elementos en total]
+          entitlementId  (entero)
+          flags  (entero)
+          id  (entero)
+          itemId  (entero)
+          trinketIds  (lista)  [709 elementos en total]
+          type  (entero)
+          attachedToId  (entero)
+          attachedToSlot  (entero)
+          materialIndex  (entero)
+          perkId  (entero)
+    Documents  (objeto)
+      documents  (lista)  [253 elementos en total]
+        item  (entero)
+        new  (sí/no)
+    GameVersion  (objeto)
+      BuildRequestor  (texto)
+      BuildStream  (texto)
+      CurrentSaveVersion  (texto)
+      FirstSaveVersion  (texto)
+      HasConfirmedEntitlementsLockWarning  (sí/no)
+      HasSetFogQuality  (sí/no)
+      HasSetGamma  (sí/no)
+      PreviousSaveVersion  (texto)
+      hadOutsiderClubOnce  (sí/no)
+    Progression  (objeto)
+      knowledges  (lista)  [359 elementos en total]
+        id  (entero)
+        images  (texto)
+        isActive  (sí/no)
+        isDisplayed  (sí/no)
+        isKnown  (sí/no)
+        isNew  (sí/no)
+      m_aiHunterCanInvadeMission  (sí/no)
+      m_airborneKarnesisHeadshotCount  (entero)
+      m_curInvasionCount  (entero)
+      m_currentLocation  (entero)
+      m_day  (entero)
+      m_firstLoopDone  (sí/no)
+      m_firstResiduumObjectCollected  (sí/no)
+      m_firstResiduumObjectSeen  (sí/no)
+      m_genericNPCKilledLoop  (sí/no)
+      m_goldenLoopDone  (sí/no)
+      m_guidedTourDone  (sí/no)
+      m_hunterCanInvadeMission  (sí/no)
+      m_hunterTutorialDone  (sí/no)
+      m_hunterUnlocked  (sí/no)
+      m_killedTargets  (lista)  [8 elementos en total]
+      m_killedTargetsCountInLoop  (entero)
+      m_mapsFinishedAlive  (objeto)
+        LOCATION_ANTENNA_ID  (entero)
+        LOCATION_ISLAND_ID  (entero)
+        LOCATION_TUTORIAL  (entero)
+        LOCATION_UPPERCITY_ID  (entero)
+        LOCATION_UPPER_ANTENNA  (entero)
+        LOCATION_WHARF_ID  (entero)
+      m_missionFamiliarityArray  (lista)  [19 elementos en total]
+        m_familiarityLevel  (entero)
+        m_location  (entero)
+        m_missionTimedSpent  (entero)
+        m_time  (entero)
+      m_oneTimeShownVideos  (lista)  [10 elementos en total]
+      m_pendingEndOfTheDayScreen  (sí/no)
+      m_pendingFlushItemsOnNewDay  (sí/no)
+      m_speedrunChallengeAvailable  (sí/no)
+      m_speedrunChallengeInProgress  (sí/no)
+      m_speedrunTime  (decimal)
+      m_tagetsKilledLoopDiff  (entero)
+      m_time  (texto)
+      m_tutorialDone  (sí/no)
+      m_uniqueDeathDamageTypes  (entero)
+      m_usedTrinkets  (lista)  [54 elementos en total]
+      m_visionariesMarkerEnabled  (objeto)
+        TARGET_ALEKSI_ID  (sí/no)
+        TARGET_EGON_ID  (sí/no)
+        TARGET_FIA_ID  (sí/no)
+        TARGET_FRANK_ID  (sí/no)
+        TARGET_HARRIET_ID  (sí/no)
+        TARGET_JOEL_ID  (sí/no)
+        TARGET_JULIANA_ID  (sí/no)
+        TARGET_NONE  (sí/no)
+        TARGET_WENJIE_ID  (sí/no)
+      m_voidEssenceAbilityUnlocked  (sí/no)
+      stressLoop  (objeto)
+        currentStressLevel  (entero)
+        currentStressXp  (entero)
+        highStressMission  (objeto)
+          missionLocation  (texto)
+          missionPeriod  (texto)
+      trackedAct  (entero)
+    StoryProperties  (objeto)
+      story  (objeto)
+        aleksisLeadGT  (objeto)
+          aleksisLeadGt20  (sí/no)
+          aleksisLeadGt30  (sí/no)
+          finishedAleksisLeadDuringGT  (sí/no)
+        allTheLiveLongDay  (objeto)
+          allTheLiveLongDay  (entero)
+        anonMarkersUC4  (objeto)
+          egorAloneMarker  (sí/no)
+          wenjieAloneMarker  (sí/no)
+          wenjieEgorGoldenloopMarker  (sí/no)
+          wenjieEgorMarker  (sí/no)
+        antennaSystems  (objeto)
+          antennaSpikerTaken  (sí/no)
+          bunkerLiaisonControlRoomLockState  (sí/no)
+          egorControlBoardVisible  (sí/no)
+          generator1Destroyed  (sí/no)
+          generator1Started  (sí/no)
+          generator2Destroyed  (sí/no)
+          generator2Started  (sí/no)
+          powerBackPowerAvailable  (entero)
+          wakeupGiftStatesSave  (texto)
+        campaign.shared  (objeto)
+          coltFinishedTutorial  (sí/no)
+          coltFoundAmiraObitNote  (sí/no)
+          coltFoundAmiraPreflightNote  (sí/no)
+          coltFoundAmiraPregnancy  (sí/no)
+          coltFoundPowerStationTumblerCode  (sí/no)
+          coltFoundSecondRAKMicrophone  (sí/no)
+          coltFoundTunnelMap  (sí/no)
+          conmanResetDay  (entero)
+          egorTriggeredDeviceID  (lista)  [4 elementos en total]
+          gu4UpdateDone  (sí/no)
+          julNoteCounter  (entero)
+          loopCodeEnigmaGiftHunt  (lista)  [4 elementos en total]
+          loopCodeGenerationDay  (entero)
+          loopCodeUbiquityContainment  (lista)  [4 elementos en total]
+          nbTimemastersKilledToday  (entero)
+          permaBoolTreasureQuest2ndGlyphIsA  (sí/no)
+          permaBoolTreasureQuest3rdGlyphIsA  (sí/no)
+          permaCodeColtSafe  (lista)  [4 elementos en total]
+          permaCodeColtTunnel  (lista)  [4 elementos en total]
+          permaCodeComplexSafeCode  (lista)  [4 elementos en total]
+          permaCodeConveyor  (lista)  [3 elementos en total]
+          permaCodeDeliveryBooth  (lista)  [4 elementos en total]
+          permaCodeFireworksContainer  (lista)  [4 elementos en total]
+          permaCodeGenerationDay  (entero)
+          permaCodeLetDieAndRetry  (lista)  [4 elementos en total]
+          permaCodeNuke  (lista)  [4 elementos en total]
+          permaCodeOutOfJuiceTurretRoom  (lista)  [4 elementos en total]
+          permaCodeSailorSafe  (lista)  [4 elementos en total]
+          permaCodeSecretLoveEntry  (lista)  [4 elementos en total]
+          permaCodeSecretLoveSafe  (lista)  [4 elementos en total]
+          permaCodeSerialKiller  (lista)  [2 elementos en total]
+          permaCodeSmokingContestGuest1  (lista)  [4 elementos en total]
+          permaCodeSmokingContestGuest2  (lista)  [4 elementos en total]
+          permaCodeSmokingContestHost  (lista)  [4 elementos en total]
+          permaCodeSpiesHQFirst  (lista)  [3 elementos en total]
+          permaCodeSpiesHQSecond  (lista)  [3 elementos en total]
+          permaCodeSpiesHQThird  (lista)  [3 elementos en total]
+          permaCodeSpyHideoutIsland  (entero)
+          permaCodeSpyHideoutUpper  (entero)
+          permaCodeSpyHideoutWharf  (entero)
+          permaCodeStatuetteSafe  (lista)  [4 elementos en total]
+          permaCodeTreasureQuest1stLockCode  (lista)  [3 elementos en total]
+          permaCodeTreasureQuest2ndLockCode  (lista)  [3 elementos en total]
+          permaCodeTreasureQuest3rdLockCode  (lista)  [3 elementos en total]
+          permaCodeTreasureQuestLocationNumbers  (lista)  [6 elementos en total]
+          permaCodeTumblerPowerStation  (lista)  [3 elementos en total]
+          permaCodeTunnelHangars  (lista)  [4 elementos en total]
+          permaCodeUCSouthGates  (lista)  [4 elementos en total]
+          permaCodeWbShutdown  (lista)  [4 elementos en total]
+          permaCodeWenjieOffices  (lista)  [4 elementos en total]
+          permaNukeWiresColors  (lista)  [4 elementos en total]
+          visitorColtEncountered02  (sí/no)
+          visitorColtEncounteredIsland  (sí/no)
+          visitorColtEncounteredUC  (sí/no)
+          visitorColtEncounteredWharf  (sí/no)
+        campaign.tutorial  (objeto)
+          firstAssassinationDone  (sí/no)
+          infusionDoneOnce  (sí/no)
+          infusionTransition  (sí/no)
+          peeingGuyHasBeenKilled  (sí/no)
+          pickedUpTodoListNote  (sí/no)
+        campaign.tutorial02  (objeto)
+          finished  (sí/no)
+        cannonmanvar  (objeto)
+          batterystate  (entero)
+          outsiderskilledbeforeend  (sí/no)
+        charlieGames  (objeto)
+          automaton  (sí/no)
+          giftHunt  (sí/no)
+          madamK  (sí/no)
+          moxie  (sí/no)
+          wakeUpChallenge  (sí/no)
+        colt.oneliners  (objeto)
+          coltAntBunkerFMSaid  (sí/no)
+          coltDiscoversWasteDisposal  (sí/no)
+          coltEnterJulOffice1Played  (sí/no)
+          coltEnterJulOffice2Played  (sí/no)
+          coltGarageNoteReactUC  (sí/no)
+          coltKilledArmoredOnce  (sí/no)
+          coltKilledArmoredTwice  (sí/no)
+          coltKilledTargetEndLevel  (sí/no)
+          coltLoopBreakIndex  (entero)
+          coltOpenedHorizonAtLeastOnce  (sí/no)
+          coltReactHorizonLine0Said  (sí/no)
+          coltReactHorizonLine1Said  (sí/no)
+          coltReactHorizonLine2Said  (sí/no)
+          coltReactHorizonLine3Said  (sí/no)
+          coltReactHorizonLine4Said  (sí/no)
+          coltRead1stPartFrankOttoMinicom  (sí/no)
+          coltReadGarbageBackgroundNote  (sí/no)
+          coltRocketCarReact  (sí/no)
+          coltRocketCarReactLine2Said  (sí/no)
+          coltRocketCarReactLine3Said  (sí/no)
+          coltSeeGarbageCollector  (sí/no)
+        colt2bit  (objeto)
+          coltPickedUpAleksisDoll  (sí/no)
+          coltTriedWrongOnes  (sí/no)
+        coltOneLiners  (objeto)
+          aleksisCarry  (entero)
+          aleksisDel  (entero)
+          aleksisDiscard  (entero)
+          aleksisFind  (entero)
+          aleksisPickup  (entero)
+          aleksisRepeat  (entero)
+          aleksisReturn  (entero)
+          charlieInv  (sí/no)
+          colt2bitGotRecording  (sí/no)
+          colt2bitInteractRec  (sí/no)
+          coltCantInteract  (sí/no)
+          coltCharlieBlinks  (entero)
+          coltCharlieChase01  (sí/no)
+          coltCharlieChase02  (sí/no)
+          coltGoodbye  (sí/no)
+          coltInviteDone1  (sí/no)
+          coltInviteDone2  (sí/no)
+          coltInviteDone3  (sí/no)
+          coltLeavingAfterFlee  (sí/no)
+          coltNewCommands  (sí/no)
+          coltReturnReopenChoice  (sí/no)
+          coltRocketFire  (sí/no)
+          coltSaferoomCyberSys  (sí/no)
+          coltWorkshopBurnt  (sí/no)
+          coltWristbandDoor  (sí/no)
+          evac  (sí/no)
+          heard2bitFirstTime  (sí/no)
+          juliannaInv  (sí/no)
+          rocket  (sí/no)
+        coltOneLinersGuidedTour  (objeto)
+          coltGT2directions  (sí/no)
+          coltGT2meetVisionaries  (sí/no)
+          coltGT2picture  (sí/no)
+          coltGT2problemSolver  (sí/no)
+          coltGT2safe  (sí/no)
+          coltGT2segueGT3  (sí/no)
+          coltGT2uptight  (sí/no)
+          coltGT2whoFrank  (sí/no)
+          coltGT5lockReact  (sí/no)
+          coltGT5noteReact  (sí/no)
+          coltGT5reactWin  (sí/no)
+          coltGT5safeReact  (sí/no)
+          coltGT7picture  (sí/no)
+          coltGT7reactLPP  (sí/no)
+          coltGTPickupUmberto  (sí/no)
+          vceGT7  (sí/no)
+        coltOneLinersGuidedTourAnt  (objeto)
+          coltGT3findbattery  (sí/no)
+          coltGT3findswitch  (sí/no)
+          coltGT3interactswitch  (sí/no)
+          coltGT3reacspkegor  (sí/no)
+          coltGT3reacwall  (sí/no)
+          coltGT3segueGT4  (sí/no)
+        coltOneLinersGuidedTourIsl  (objeto)
+          coltGT4frankmusic  (sí/no)
+          coltGT4hackfeedback  (sí/no)
+          coltGT4officeenter  (sí/no)
+          coltGT4portrait  (sí/no)
+          coltGT4security  (sí/no)
+          coltGT4segueGT5  (sí/no)
+        coltOneLinersUC4  (objeto)
+          coltAleksisDead  (sí/no)
+          coltAleksisInvitation  (sí/no)
+          coltAleksisMusicDead  (sí/no)
+          coltAnonAleksis  (sí/no)
+          coltAnonBeerTaps  (sí/no)
+          coltAnonBouncers  (sí/no)
+          coltAnonChocolateBeer  (sí/no)
+          coltAnonGrinder  (sí/no)
+          coltAnonMasks  (sí/no)
+          coltAnonMeat  (sí/no)
+          coltAnonStatue  (sí/no)
+          coltAnonTestAlive  (sí/no)
+          coltAnonTestDead  (entero)
+          coltCorrectInputMusic  (sí/no)
+          coltLanaSigEquipFinished  (sí/no)
+          coltMusicTheOne  (sí/no)
+          coltRakFmSeven  (sí/no)
+          coltReactDancearea  (sí/no)
+          coltRocketCar  (sí/no)
+          coltSawDanceLaunchpad  (sí/no)
+          coltSawLaunchpad  (sí/no)
+          coltSawRoomLaunchpad  (sí/no)
+        coltStayInLoop  (objeto)
+          coltDebatedJul  (sí/no)
+          coltStayInLoop  (sí/no)
+          isColtReturnFirst  (sí/no)
+          peaceFulEnd  (sí/no)
+        conman.action.antenna01  (objeto)
+          egonDeviceTurnedOff  (texto)
+          greenPodCameraBroken  (sí/no)
+          lanaPickedUpByPlayer  (sí/no)
+          lightExperimentCrankPlugged  (sí/no)
+          lightExperimentFlaskBroken  (sí/no)
+          lightExperimentFlaskEmpty  (sí/no)
+          ligthExperimentStatus  (texto)
+          powerDestination  (texto)
+          refillerBroken  (sí/no)
+          wakeUpChallengeSucceeded  (sí/no)
+        conman.action.island01  (objeto)
+          coltHasLeftWithWristband  (sí/no)
+        conman.action.island02  (objeto)
+          coltKilledCollectorInIsland2  (sí/no)
+          nukeHasExploded  (sí/no)
+        conman.action.island03  (objeto)
+          secretLoveCharlieDrowned  (sí/no)
+          secretLoveFiaDrowned  (sí/no)
+        conman.action.upperCity01  (objeto)
+          allPowerBoxesDestroyed  (sí/no)
+          artElecricBoxDestroyed  (sí/no)
+          artNPCkilled  (sí/no)
+          brokenSouthGatesElectricBox  (sí/no)
+          diggersNotKilled  (sí/no)
+          hammeringGuyKilled  (sí/no)
+          killDrunkNPC  (sí/no)
+          moxieHacked  (sí/no)
+          noSmokingContest  (sí/no)
+          openedSouthGates  (sí/no)
+          scDoorOpened  (sí/no)
+          smokingPoisonNotAtChair  (texto)
+          treasureQuestCabinetOpened  (sí/no)
+          treasureQuestRewardConsumed  (sí/no)
+        conman.action.upperCity02  (objeto)
+          crankWheelPlugged  (sí/no)
+          playerSelectedRightInvitation  (sí/no)
+          playerSelectedWrongInvitation  (sí/no)
+          playerSelectedWrongInvitationNbr  (entero)
+          snipersKilled  (sí/no)
+        conman.action.upperCity03  (objeto)
+          candyTrapActivated  (sí/no)
+          cannonManFellOnWharf  (sí/no)
+          cannonManStuck  (sí/no)
+          concertSuffocate  (sí/no)
+          moxieWonandPlayerSpotted  (sí/no)
+          smokinContestGimpKilled  (sí/no)
+          smokingContestHostKilled  (sí/no)
+        conman.action.upperCity04  (objeto)
+          gtJuliannaHasBeenKilled  (sí/no)
+          gtJuliannaHasBeenKilledDuringPreviousLoop  (sí/no)
+        conman.action.wharf01  (objeto)
+          dryDockButtonWasPushed  (sí/no)
+          harrietIsKilled  (sí/no)
+          playerHasTrappedFireworks  (sí/no)
+          playerMissedSabotage  (sí/no)
+          sacrificedIsKilled  (sí/no)
+          sailorwaskilled  (sí/no)
+          singerIsKilled  (sí/no)
+          suicidalIslanderDiesBeforeDusk  (sí/no)
+        conman.action.wharf03  (objeto)
+          amadorKilledInHisWorkshop  (sí/no)
+          ldarBatteryUnplugged  (sí/no)
+          ldarPlayerTouchedLaserTrap  (sí/no)
+          pickRexlyWillRememberTheConversation  (sí/no)
+          smokingContestGuest1Killed  (sí/no)
+          smokingContestGuest2Killed  (sí/no)
+        conman.action.world  (objeto)
+          aleksisHasBeenKilled  (sí/no)
+          aleksisHasBeenKilledDuringPreviousLoop  (sí/no)
+          coltFinishedDay2Tutorial  (sí/no)
+          coltHasBeenKilled  (sí/no)
+          coltHasBeenKilledDuringPreviousLoop  (sí/no)
+          deliriumMachineExplodedDuringPreviousLoop  (sí/no)
+          deliveriesHasBeenPlugged  (texto)
+          deliveryLocationChoosen  (texto)
+          deliveryOrderPeriod  (texto)
+          deliveryOrderRetreived  (sí/no)
+          egonHasBeenKilled  (sí/no)
+          egonHasBeenKilledDuringPreviousLoop  (sí/no)
+          fiaHasBeenKilled  (sí/no)
+          fiaHasBeenKilledDuringPreviousLoop  (sí/no)
+          finalLoopReady  (sí/no)
+          foundHavocDuringGT  (sí/no)
+          foundKarnesisDuringGT  (sí/no)
+          foundShiftDuringGT  (sí/no)
+          frankHasBeenKilled  (sí/no)
+          frankHasBeenKilledDuringPreviousLoop  (sí/no)
+          guidedTourDay2Started  (sí/no)
+          harrietHasBeenKilled  (sí/no)
+          harrietHasBeenKilledDuringPreviousLoop  (sí/no)
+          joelHasBeenKilled  (sí/no)
+          joelHasBeenKilledDuringPreviousLoop  (sí/no)
+          juliannaHasBeenKilled  (sí/no)
+          juliannaHasBeenKilledDuringPreviousLoop  (sí/no)
+          modalTutorialPostGTComplete  (sí/no)
+          modalTutorialPostPrologueComplete  (sí/no)
+          modalTutorialPostSlabInfusion  (sí/no)
+          modalTutorialPostUbiquityAnyOutcome  (sí/no)
+          modalTutorialPostUbiquitySuccess  (sí/no)
+          modalTutorialTimeSkip  (sí/no)
+          modalTutorialTimeSkipFailCounter  (entero)
+          oneLoverDrownedDuringPreviousLoop  (sí/no)
+          wenjieHasBeenKilled  (sí/no)
+          wenjieHasBeenKilledDuringPreviousLoop  (sí/no)
+        conman.state.antenna  (objeto)
+          aleksisInvitation  (texto)
+          flaskLocation  (texto)
+          greenPodCameraBrokenState  (sí/no)
+          isLanaInMachine  (sí/no)
+          leCrankPlugged  (sí/no)
+          powerIsBack  (sí/no)
+          wenjieKilled  (sí/no)
+        conman.state.island  (objeto)
+          atLeastOneDrownedLover  (sí/no)
+          charlieGoesToSecretLove  (sí/no)
+          coltSabotagedTheGasSystem  (sí/no)
+          coltWearsAWristband  (sí/no)
+          fiaGoesToSecretLove  (sí/no)
+          islandHasExploded  (sí/no)
+          powerIsBack  (sí/no)
+          sailorcomestoisland  (sí/no)
+          secretLoveCodeCharlieKnown  (sí/no)
+          secretLoveCodeFiaKnown  (sí/no)
+          secretLoveIsAvailable  (sí/no)
+        conman.state.menu  (objeto)
+          infusedHilde  (sí/no)
+          infusedRoxanne  (sí/no)
+          infusedSylvie  (sí/no)
+          infusedUma  (sí/no)
+          resultScreenNoColt  (sí/no)
+        conman.state.upperCity  (objeto)
+          artElectricBoxIsDestroyed  (sí/no)
+          artNPCwasKilled  (sí/no)
+          cannonManStillThere  (sí/no)
+          charlieGarageOpened  (sí/no)
+          crankWheelInPlace  (sí/no)
+          drunkNPCbottleCount  (entero)
+          drunkNPCwasKilled  (sí/no)
+          egonIsAtParty  (sí/no)
+          fireworksContainerIsKnown  (sí/no)
+          juliannaAppartmentIsOpened  (sí/no)
+          moxieFirstFloorEmptied  (sí/no)
+          moxieHasBeenAmbushed  (sí/no)
+          npcTrappedByCandy  (sí/no)
+          planksWereBuilt  (sí/no)
+          playerKnowsAboutRocketPassNote  (sí/no)
+          playerKnowsAboutTooBitMemory  (sí/no)
+          powerIsBack  (sí/no)
+          scDoorUnlocked  (sí/no)
+          smokingContestGimpIsAlive  (sí/no)
+          smokingContestGuest1IsAlive  (sí/no)
+          smokingContestGuest2IsAlive  (sí/no)
+          smokingContestHostIsAlive  (sí/no)
+          snipersPlanChosen  (entero)
+          someSnipersHaveBeenKilled  (sí/no)
+          southGatesPowerOff  (sí/no)
+          southGatesProperlyOpened  (sí/no)
+          theArtistLettersCount  (entero)
+          treasureQuestCabinetAlreadyOpened  (sí/no)
+          treasureQuestRewardIsEmpty  (sí/no)
+          trinketInDaBubble  (sí/no)
+          twoBitIsHacked  (sí/no)
+          uc4TurretCount  (entero)
+          wallIsDug  (sí/no)
+          wenjieIsAtParty  (sí/no)
+          workshopIsBurnt  (sí/no)
+        conman.state.wharf  (objeto)
+          amadorSurvivedSacrifice  (sí/no)
+          amadorSurvivedWorkshop  (sí/no)
+          cannonManIsOnWharf  (sí/no)
+          collectorIsInWharf  (sí/no)
+          drinkingGamePlayerNotDead  (texto)
+          dryDockGatesOpened  (sí/no)
+          egonGuardsAreHere  (sí/no)
+          fireworkBehaviour  (texto)
+          fireworksContainerCodeIsKnown  (sí/no)
+          franklaunchthefirework  (sí/no)
+          ldarKeypadIsStillUnavailable  (sí/no)
+          ldarTrapIsStillPowered  (sí/no)
+          maskWorkshopIsOpen  (sí/no)
+          pickRexlyIsAway  (sí/no)
+          powerIsBack  (sí/no)
+          secretLoveCodeSegue  (sí/no)
+          sewerCodeIsKnown  (sí/no)
+          suicidalCannisterHasLeaked  (sí/no)
+          suicidalIslanderIsAlreadyDead  (sí/no)
+          theSacrificesContinue  (sí/no)
+          theSingerIsMakingProgress  (sí/no)
+        conman.state.world  (objeto)
+          antennaIsPlayable  (sí/no)
+          finalLoopBegun  (sí/no)
+          frankIsDeadSinceTheMorning  (sí/no)
+          islandIsPlayable  (sí/no)
+          upperCityIsPlayable  (sí/no)
+          wharfIsPlayable  (sí/no)
+        currentMap  (objeto)
+          currentMap  (texto)
+        currentReprise  (objeto)
+          isFirstReprise  (sí/no)
+          isSecondReprise  (sí/no)
+        currentTimemasters  (objeto)
+          areAllTimeMastersDead  (sí/no)
+          numberOfTimemastersDeadInMap  (entero)
+        deathDaySuit  (objeto)
+          listOfDeadNaked  (lista)  [14 elementos en total]
+        drunkGuyUpper  (objeto)
+          isNormalTrigger  (sí/no)
+        egorSecuritySystem  (objeto)
+          leverDown  (sí/no)
+          powerUnitDestroyed  (sí/no)
+        encounter_selector  (objeto)
+          enum_selection  (lista)  [1 elementos en total]
+          map_selection  (lista)  [12 elementos en total]
+        hunter.progression  (objeto)
+          assassination  (entero)
+          bigStreak  (entero)
+          boobyTrapped  (entero)
+          brutality  (entero)
+          consecutiveWins  (entero)
+          coward  (entero)
+          creative  (entero)
+          damage  (entero)
+          died  (entero)
+          eatThat  (entero)
+          exoKill  (entero)
+          exploded  (entero)
+          extremeBrutality  (entero)
+          forced  (entero)
+          fullPowered  (entero)
+          goodActor  (entero)
+          guerilleros  (entero)
+          hugeStreak  (entero)
+          immortal  (entero)
+          inflictedHeadshotOnce  (entero)
+          inflictedHeadshotThrice  (entero)
+          inflictedHeadshotTwice  (entero)
+          killedColt  (entero)
+          killedColtOnce  (entero)
+          killedColtThrice  (entero)
+          killedColtTwice  (entero)
+          killedColtWhileSliding  (entero)
+          killedColtWithHandgun  (entero)
+          killedColtWithKick  (entero)
+          killedColtWithKickThrice  (entero)
+          killedColtWithMachete  (entero)
+          killedColtWithMine  (entero)
+          killedColtWithMineOnce  (entero)
+          killedColtWithMineTwice  (entero)
+          killedColtWithRifle  (entero)
+          killedColtWithShotgun  (entero)
+          killedColtWithSword  (entero)
+          killedColtWithUzi  (entero)
+          killedColtWithinAMinute  (entero)
+          lastDamageScore  (entero)
+          linkedToMyFist  (entero)
+          masterOfPuppet  (entero)
+          militiaKill  (entero)
+          niceStreak  (entero)
+          nothingSuperflous  (entero)
+          nothingSuperfluous  (entero)
+          skyIsTheLimit  (entero)
+          skyIsTheLimitOverdrive  (entero)
+          sonicBoom  (entero)
+          streak  (entero)
+          survivedFiveMinutes  (entero)
+          survivedTenMinutes  (entero)
+          survivedThreeMinutes  (entero)
+          switched  (entero)
+          totalDefeats  (entero)
+          totalWins  (entero)
+          trapped  (entero)
+          tripped  (entero)
+          unlockedFeats  (entero)
+          unscathed  (entero)
+          winNoWeaponEquipped  (entero)
+        hunter.progression.bank  (objeto)
+          assassination  (entero)
+          bigStreak  (entero)
+          boobyTrapped  (entero)
+          brutality  (entero)
+          consecutiveWins  (entero)
+          coward  (entero)
+          creative  (entero)
+          damage  (entero)
+          died  (entero)
+          eatThat  (entero)
+          exoKill  (entero)
+          exploded  (entero)
+          extremeBrutality  (entero)
+          forced  (entero)
+          fullPowered  (entero)
+          goodActor  (entero)
+          guerilleros  (entero)
+          hugeStreak  (entero)
+          immortal  (entero)
+          inflictedHeadshotOnce  (entero)
+          inflictedHeadshotThrice  (entero)
+          inflictedHeadshotTwice  (entero)
+          killedColt  (entero)
+          killedColtOnce  (entero)
+          killedColtThrice  (entero)
+          killedColtTwice  (entero)
+          killedColtWhileSliding  (entero)
+          killedColtWithHandgun  (entero)
+          killedColtWithKick  (entero)
+          killedColtWithKickThrice  (entero)
+          killedColtWithMachete  (entero)
+          killedColtWithMine  (entero)
+          killedColtWithMineOnce  (entero)
+          killedColtWithMineTwice  (entero)
+          killedColtWithRifle  (entero)
+          killedColtWithShotgun  (entero)
+          killedColtWithSword  (entero)
+          killedColtWithUzi  (entero)
+          killedColtWithinAMinute  (entero)
+          lastDamageScore  (entero)
+          linkedToMyFist  (entero)
+          masterOfPuppet  (entero)
+          militiaKill  (entero)
+          niceStreak  (entero)
+          nothingSuperflous  (entero)
+          nothingSuperfluous  (entero)
+          skyIsTheLimit  (entero)
+          skyIsTheLimitOverdrive  (entero)
+          sonicBoom  (entero)
+          streak  (entero)
+          survivedFiveMinutes  (entero)
+          survivedTenMinutes  (entero)
+          survivedThreeMinutes  (entero)
+          switched  (entero)
+          totalDefeats  (entero)
+          totalWins  (entero)
+          trapped  (entero)
+          tripped  (entero)
+          unlockedFeats  (entero)
+          unscathed  (entero)
+          winNoWeaponEquipped  (entero)
+        julOneLinersUC4  (objeto)
+          julAnonMeat  (sí/no)
+          julAnonStatue  (entero)
+          julAnonTest  (sí/no)
+        maps.antenna.ant3ColtOneLiners  (objeto)
+          coltHarvestTimeOnce  (sí/no)
+          coltPlugHarvester  (sí/no)
+          coltReactWenjieFound  (sí/no)
+          coltReadsResiddumNotesOnce  (sí/no)
+          coltWenjieFoundOnce  (sí/no)
+          coltWenjieFoundTwice  (sí/no)
+        maps.antenna.hildeUserVar  (objeto)
+          hildeObtained  (sí/no)
+          lanaObtainedDuringGt  (sí/no)
+        maps.antenna.wenjieUserVar  (objeto)
+          flaskBroken  (sí/no)
+          flaskEmpty  (sí/no)
+          wenjieKilledOnce  (sí/no)
+        maps.antenna.wenjiesLightTransmission  (objeto)
+          closestWenjieNpcs  (lista)  [1 elementos en total]
+          killedWenjie  (nulo)
+        maps.island.island02  (objeto)
+          secretlovepaintingsfound  (entero)
+        maps.island.island03  (objeto)
+          secretlove.coltOneLinerColtBrokenWindow  (sí/no)
+          secretlove.coltOneLinerColtRadioDisabledDone  (sí/no)
+          secretlove.stringerdeleriumentrydone  (sí/no)
+          secretlove.stringerdiscoverbunkerdone  (sí/no)
+          secretlove.stringerdiscoverrelationshipdone  (sí/no)
+          secretlove.stringermachinecodedone  (sí/no)
+          secretlove.stringertargetsspotteddone  (sí/no)
+        maps.tutorial.tutorialProgress  (objeto)
+          breakLoopFMSeen  (sí/no)
+          breakLoopFMSeenSecond  (sí/no)
+          breakitalreadyFMSeen  (sí/no)
+          breakloopbeachfm  (sí/no)
+          coltEnters0451  (sí/no)
+          coltLeavesKeypad  (sí/no)
+          coltListenedFrankShow  (sí/no)
+          coltPickedUpPostcard  (sí/no)
+          coltradioloop2Completed  (sí/no)
+          coltradioloopCompleted  (sí/no)
+          enterColtHutCompleted  (sí/no)
+          enterColtHutGTCompleted  (sí/no)
+          firstdeathwakeupCompleted  (sí/no)
+          firstknowledgerecieved  (sí/no)
+          firstwakeupCompleted  (sí/no)
+          guidetourwakeupCompleted  (sí/no)
+          imptutorialCompleted  (sí/no)
+          imyouFMSeen  (sí/no)
+          infusionwakeupCompleted  (sí/no)
+          interactVisionaryBoardFirstTime  (sí/no)
+          interactVisionaryBoardGT  (sí/no)
+          juliannaSpeakerCompleted  (sí/no)
+          juliannabeachfm  (sí/no)
+          kicktutorialCompleted  (sí/no)
+          killingIslanderCompleted  (sí/no)
+          killinggroupofislandersCompleted  (sí/no)
+          killthevisionariesFMSeen  (sí/no)
+          lookedatVisionaryboard  (sí/no)
+          pickedUpHackingtoolPostUC4  (sí/no)
+          pickedUpMachete  (sí/no)
+          pickedUpTrinket  (sí/no)
+          pickeduphackingtoolsecondloop  (sí/no)
+          picksUpGunCompleted  (sí/no)
+          picksUpHackingmajigCompleted  (sí/no)
+          rememberFMSeen  (sí/no)
+          secondwakeupCompleted  (sí/no)
+          visitorcolteventCompleted  (sí/no)
+          whoareyoufmSeen  (sí/no)
+          youknowthecodeFMSeen  (sí/no)
+        midnightSealSystem  (objeto)
+          actCompleted  (entero)
+          briefIsInQuarantine  (sí/no)
+          briefQuarantineCounter  (entero)
+          briefQuarantineTimeValue  (decimal)
+          chatterEarlyCategoryIsNotSeal  (sí/no)
+          chatterEarlyIsInQuarantine  (sí/no)
+          chatterEarlyQuarantineCounter  (entero)
+          chatterEarlyQuarantineTimeValue  (decimal)
+          chatterEarlySealSystem  (lista)  [12 elementos en total]
+          chatterLaterCategoryIsNotSeal  (sí/no)
+          chatterLaterIsInQuarantine  (sí/no)
+          chatterLaterQuarantineCounter  (entero)
+          chatterLaterQuarantineTimeValue  (decimal)
+          chatterLaterSealSystem  (lista)  [9 elementos en total]
+          convo3pDeathByTrargetIsNotSeal  (sí/no)
+          convoBriefAlexsisIsNotSeal  (sí/no)
+          convoBriefCharlieIsNotSeal  (sí/no)
+          convoBriefEgorIsNotSeal  (sí/no)
+          convoBriefFiaIsNotSeal  (sí/no)
+          convoBriefFrankIsNotSeal  (sí/no)
+          convoBriefHarrietIsNotSeal  (sí/no)
+          convoBriefWenjieIsNotSeal  (sí/no)
+          convoChoke1930IsNotSeal  (sí/no)
+          convoChokeAeon2IsNotSeal  (sí/no)
+          convoChokeAeonIsNotSeal  (sí/no)
+          convoChokeColtHistoryIsNotSeal  (sí/no)
+          convoChokeFatherIsNotSeal  (sí/no)
+          convoChokeGlDiscoveryIsNotSeal  (sí/no)
+          convoChokeGlLateIsNotSeal  (sí/no)
+          convoChokeLppIsNotSeal  (sí/no)
+          convoChokeSlabsIsNotSeal  (sí/no)
+          convoColtMotivationIsNotSeal  (sí/no)
+          convoDaughter01IsNotSeal  (sí/no)
+          convoDaughter02IsNotSeal  (sí/no)
+          convoDeathGenericIs1NotSeal  (sí/no)
+          convoEndChickenIsNotSeal  (entero)
+          convoEndDumbIsNotSeal  (sí/no)
+          convoEndHalfDumbIsNotSeal  (sí/no)
+          convoEndRuthlessIsNotSeal  (sí/no)
+          convoEndStayIsNotSeal  (sí/no)
+          convoFirstDeathByJulIsNotSeal  (sí/no)
+          convoFirstNonTargetMissionIsNotSeal  (sí/no)
+          convoFrankMusicIsNotSeal  (sí/no)
+          convoGlAntennaIsNotSeal  (sí/no)
+          convoGlIslandFailIsNotSeal  (sí/no)
+          convoGlIslandIsNotSeal  (sí/no)
+          convoGlUpperFailIsNotSeal  (sí/no)
+          convoGlUpperIsNotSeal  (sí/no)
+          convoGlobalDaughterIsNotSeal  (sí/no)
+          convoGtPostInfusionIsNotSeal  (sí/no)
+          convoGuidedTourAnt2IsNotSeal  (sí/no)
+          convoGuidedTourIsl3IsNotSeal  (sí/no)
+          convoGuidedTourUc1IsNotSeal  (sí/no)
+          convoGuidedTourUc4IsNotSeal  (sí/no)
+          convoJulKillIsNotSeal  (sí/no)
+          convoKilledAlexsisIsNotSeal  (sí/no)
+          convoKilledCharlieIsNotSeal  (sí/no)
+          convoKilledEgorIsNotSeal  (sí/no)
+          convoKilledFiaAndCharlieIsNotSeal  (sí/no)
+          convoKilledFiaIsNotSeal  (sí/no)
+          convoKilledFrankIsNotSeal  (sí/no)
+          convoKilledHarrietIsNotSeal  (sí/no)
+          convoKilledTarget3pTimesIsNotSeal  (sí/no)
+          convoKilledWenjieIsNotSeal  (sí/no)
+          convoLeftTargetMissionIsNotSeal  (sí/no)
+          convoPickRexlyFinishIsNotSeal  (sí/no)
+          convoSecondDeathJulKillIsNotSeal  (sí/no)
+          convoSerialKillerIsNotSeal  (sí/no)
+          convoTakePowerBackFinishIsNotSeal  (sí/no)
+          convoTheHuntCompleteIsNotSeal  (sí/no)
+          convocarrierstearsIsNotSeal  (sí/no)
+          daughterConvoAlreadyPlayed  (entero)
+          globalChatterIsInQuarantine  (sí/no)
+          globalChatterQuarantineCounter  (entero)
+          globalChatterQuarantineTimeValue  (decimal)
+          globalRadioCallIsInQuarantine  (sí/no)
+          globalRcallQuarantineCounter  (entero)
+          globalRcallQuarantineTimeValue  (decimal)
+          isFirstDayPostGuidedTour  (entero)
+          isNextDayAfterCompletedFourLeads  (entero)
+          isSameDayPostGuidedTour  (entero)
+          killedIsInQuarantine  (sí/no)
+          killedQuarantineCounter  (entero)
+          killedQuarantineTimeValue  (decimal)
+          legacyCategoryIsNotSeal  (entero)
+          pickrexlyDoneOnce  (sí/no)
+          playerDeathByEnvironmentCount  (entero)
+          playerDeathByEternalistCount  (entero)
+          playerDeathByHunter  (sí/no)
+          playerLeavesMissionWithNoKillTarget  (sí/no)
+          playerMeetHisDouble  (sí/no)
+          serialKillerDoneOnce  (sí/no)
+          specialCategoryIsNotSeal  (entero)
+          storyCategoryIsNotSeal  (entero)
+          takeThePowerBackDoneOnce  (sí/no)
+        minitelProperties  (objeto)
+          noteRead  (lista)  [35 elementos en total]
+        oneLinersAntenna  (objeto)
+          coltEgorAsylumSaid  (sí/no)
+          coltLeaveNoteHuntPlayed  (sí/no)
+        permaCyberJoel  (objeto)
+          charlieInvUsedAlready  (entero)
+          counterSinceLastVisit  (entero)
+          evacuationUsedAlready  (entero)
+          ignitionFailedOnce  (sí/no)
+          ignitionUsedAlready  (entero)
+          joelDeathCount  (entero)
+          julesInvUsedAlready  (entero)
+          lastVisitDayWasThe  (entero)
+          playerLoggedForTheXXXTime  (entero)
+          playerPassedTheGate  (sí/no)
+          playerSelectedCharlie  (sí/no)
+          playerSelectedEvac  (sí/no)
+          playerSelectedIgnition  (sí/no)
+          playerSelectedJuliana  (sí/no)
+          talkedWith2BitOnce  (sí/no)
+          talkedWith2BitTwice  (sí/no)
+          todayVisitDayIsThe  (entero)
+          windowsBroken0  (sí/no)
+          windowsBroken11  (sí/no)
+          windowsBroken12  (sí/no)
+          windowsBroken2  (sí/no)
+          windowsBroken3  (sí/no)
+        playItAgain  (objeto)
+          playItAgain  (sí/no)
+        radioCallPickup  (objeto)
+          noteAmiraObitAlreadyPickup  (sí/no)
+          noteAmiraPreflightAlreadyPickup  (sí/no)
+          noteAmiraPregnancyAlreadyPickup  (sí/no)
+          tapeColtJoinAeonAlreadyPickup  (sí/no)
+          tapeHuntBunkerWharfHUDNotificationNeeded  (sí/no)
+          tapeRakLaunchAlreadyPickup  (sí/no)
+        radioCallRules  (objeto)
+          alexsisIsDead  (sí/no)
+          charlieIsDead  (sí/no)
+          deahCountToJul  (entero)
+          deathCountToAlexsis  (entero)
+          deathCountToCharlie  (entero)
+          deathCountToEgor  (entero)
+          deathCountToFia  (entero)
+          deathCountToFrank  (entero)
+          deathCountToHarriet  (entero)
+          deathCountToWenjie  (entero)
+          egorActCompletedOnce  (sí/no)
+          egorIsDead  (sí/no)
+          fiaIsDead  (sí/no)
+          fireworkActCompletedOnce  (sí/no)
+          frankDiedDuringFirework  (sí/no)
+          frankIsDead  (sí/no)
+          harrietIsDead  (sí/no)
+          infusionActCompletedOnce  (sí/no)
+          julIsDead  (sí/no)
+          numberOfMissions  (entero)
+          playerCommitSuicide  (sí/no)
+          playerHasTalkWithJul  (sí/no)
+          radioCallIsPlaying  (sí/no)
+          rakPasswordRecover  (entero)
+          secretLoveActCompletedOnce  (sí/no)
+          slabIsUpgraded  (sí/no)
+          stayInTheLoop  (sí/no)
+          thehuntActCompletedOnce  (sí/no)
+          wenjieActCompletedOnce  (sí/no)
+          wenjieIsDead  (sí/no)
+        rocketcarDoorProperties  (objeto)
+          firstTimeUsingMicrophone  (sí/no)
+          firstTimeUsingMicrophone2  (sí/no)
+          julRocketCarUnknownIndexesUsed  (lista)  [5 elementos en total]
+          passwordIndexes  (lista)  [4 elementos en total]
+          tumblerCodeMdntPlayed  (sí/no)
+        secretLoveProgress  (objeto)
+          foundCharliePhoto  (sí/no)
+          foundFiaPhoto  (sí/no)
+        smokingContestProperties  (objeto)
+          guest1InvitationFound  (sí/no)
+          guest2InvitationFound  (sí/no)
+          smokingContestKeypad1CodeKnown  (sí/no)
+          smokingContestKeypad2CodeKnown  (sí/no)
+          smokingContestKeypad3CodeKnown  (sí/no)
+        stingers  (objeto)
+          ceremonyDiscover  (sí/no)
+          departedHideout  (sí/no)
+          discoverLetDieRetry  (sí/no)
+          discoverLilasApartement  (sí/no)
+          fireworksExplodes  (sí/no)
+          openSecretLoveSafe  (sí/no)
+          sabotageFireworks  (sí/no)
+          savedPick  (sí/no)
+        stingersAntenna  (objeto)
+          egorLabsExploredStinger  (sí/no)
+          infusionDiscovered  (sí/no)
+          powerBackStinger  (sí/no)
+          tidevarvStationExploredStinger  (sí/no)
+          tidevarvStationOpenedStinger  (sí/no)
+          wenjieKilled  (sí/no)
+        stingersIsland  (objeto)
+          stingerdiscoveryboathouse  (sí/no)
+          stingerdiscoverycoltbooth  (sí/no)
+          stingerdiscoverydeparted  (sí/no)
+          stingerdiscoverydepartedarchive  (sí/no)
+          stingerdiscoverywbsecurity  (sí/no)
+          stingerdiscoverywbsewer  (sí/no)
+          stingergetclasspath  (sí/no)
+        stingersUpperCity  (objeto)
+          aleksisGrinderStinger  (sí/no)
+          anonymousStinger  (sí/no)
+          coltApartmentStinger  (sí/no)
+          firstTalkWith2Bit  (sí/no)
+          juliannaApt  (sí/no)
+          libraryStinger  (sí/no)
+          moxieStinger  (sí/no)
+          rakDoorStinger  (sí/no)
+          rocketCarStinger  (sí/no)
+          twoBitDiscovery  (sí/no)
+          workshopStinger  (sí/no)
+          yasenStationStinger  (sí/no)
+        streetspeakersconditions  (objeto)
+          isFirstHunterSpawn  (sí/no)
+          numbersOfTargetDead  (entero)
+        tapePickupReac  (objeto)
+          coltLogisticsReac  (sí/no)
+          coltScheduleReac  (sí/no)
+        tradeAutomatonUserpropertyset  (objeto)
+          automatonPowered  (sí/no)
+          crankReference  (lista)  [1 elementos en total]
+          haveAll  (sí/no)
+          haveCrank  (sí/no)
+          haveMask  (sí/no)
+          haveTurret  (sí/no)
+          headReference  (lista)  [1 elementos en total]
+          turretIsMagicSuppressionDevice  (sí/no)
+        upperAntenna  (objeto)
+          isPlayerInUpperAntenna  (sí/no)
+        upperAntennaStingers  (objeto)
+          arrivingAtJul  (sí/no)
+          coltStandUp  (sí/no)
+          enteringLittleOffice  (sí/no)
+        upperGuidedTour  (objeto)
+          coltGT2Complex  (sí/no)
+          coltReactCharlieCall  (sí/no)
+          tookLilasPicture  (sí/no)
+    TimeEssence  (objeto)
+      m_currency  (entero)
+    Tutorials  (objeto)
+      tutorials  (lista)  [123 elementos en total]
+        name  (texto)
+        read  (sí/no)
+        timesShown  (entero)
+        unlockOrder  (entero)
+      videoTutorialsUnlocked  (entero)
+  mapState  (lista)  [4 elementos en total]
+    entities  (lista)  [624 elementos en total]
+      id  (entero)
+      name  (texto)
+      state  (objeto)
+        cpnt  (lista/nulo)  [596 elementos en total]
+          step  (entero)
+          type  (texto)
+          usable  (sí/no)
+          nextState  (entero)
+          state  (entero)
+          safeCrankWheel  (objeto)
+            hasCrankWheel  (sí/no)
+            isCrankWheelLocked  (sí/no)
+          locked  (sí/no)
+    mapName  (texto)
+    numVisit  (entero)
+    removedEntities  (lista/nulo)  [2 elementos en total]
+
+
+LISTA PLANA DE NOMBRES ÚNICOS (orden de aparición)
+======================================================================
+date
+save
+commonState
+Arsenals
+character
+content
+gameFlowProperties
+exotics
+firstInfused
+hasAlreadyFoundCharacterTrinket
+slabsFound
+loadout
+characterTrinketIds
+outfitId
+slots
+arsenalId
+embeddedTrinket
+isFavorite
+isInfused
+isNewlyAcquired
+item
+selectedMaterial
+trinkets
+trinketDecl
+items
+entitlementId
+flags
+id
+itemId
+trinketIds
+type
+attachedToId
+attachedToSlot
+materialIndex
+perkId
+Documents
+documents
+new
+GameVersion
+BuildRequestor
+BuildStream
+CurrentSaveVersion
+FirstSaveVersion
+HasConfirmedEntitlementsLockWarning
+HasSetFogQuality
+HasSetGamma
+PreviousSaveVersion
+hadOutsiderClubOnce
+Progression
+knowledges
+images
+isActive
+isDisplayed
+isKnown
+isNew
+m_aiHunterCanInvadeMission
+m_airborneKarnesisHeadshotCount
+m_curInvasionCount
+m_currentLocation
+m_day
+m_firstLoopDone
+m_firstResiduumObjectCollected
+m_firstResiduumObjectSeen
+m_genericNPCKilledLoop
+m_goldenLoopDone
+m_guidedTourDone
+m_hunterCanInvadeMission
+m_hunterTutorialDone
+m_hunterUnlocked
+m_killedTargets
+m_killedTargetsCountInLoop
+m_mapsFinishedAlive
+LOCATION_ANTENNA_ID
+LOCATION_ISLAND_ID
+LOCATION_TUTORIAL
+LOCATION_UPPERCITY_ID
+LOCATION_UPPER_ANTENNA
+LOCATION_WHARF_ID
+m_missionFamiliarityArray
+m_familiarityLevel
+m_location
+m_missionTimedSpent
+m_time
+m_oneTimeShownVideos
+m_pendingEndOfTheDayScreen
+m_pendingFlushItemsOnNewDay
+m_speedrunChallengeAvailable
+m_speedrunChallengeInProgress
+m_speedrunTime
+m_tagetsKilledLoopDiff
+m_tutorialDone
+m_uniqueDeathDamageTypes
+m_usedTrinkets
+m_visionariesMarkerEnabled
+TARGET_ALEKSI_ID
+TARGET_EGON_ID
+TARGET_FIA_ID
+TARGET_FRANK_ID
+TARGET_HARRIET_ID
+TARGET_JOEL_ID
+TARGET_JULIANA_ID
+TARGET_NONE
+TARGET_WENJIE_ID
+m_voidEssenceAbilityUnlocked
+stressLoop
+currentStressLevel
+currentStressXp
+highStressMission
+missionLocation
+missionPeriod
+trackedAct
+StoryProperties
+story
+aleksisLeadGT
+aleksisLeadGt20
+aleksisLeadGt30
+finishedAleksisLeadDuringGT
+allTheLiveLongDay
+anonMarkersUC4
+egorAloneMarker
+wenjieAloneMarker
+wenjieEgorGoldenloopMarker
+wenjieEgorMarker
+antennaSystems
+antennaSpikerTaken
+bunkerLiaisonControlRoomLockState
+egorControlBoardVisible
+generator1Destroyed
+generator1Started
+generator2Destroyed
+generator2Started
+powerBackPowerAvailable
+wakeupGiftStatesSave
+campaign.shared
+coltFinishedTutorial
+coltFoundAmiraObitNote
+coltFoundAmiraPreflightNote
+coltFoundAmiraPregnancy
+coltFoundPowerStationTumblerCode
+coltFoundSecondRAKMicrophone
+coltFoundTunnelMap
+conmanResetDay
+egorTriggeredDeviceID
+gu4UpdateDone
+julNoteCounter
+loopCodeEnigmaGiftHunt
+loopCodeGenerationDay
+loopCodeUbiquityContainment
+nbTimemastersKilledToday
+permaBoolTreasureQuest2ndGlyphIsA
+permaBoolTreasureQuest3rdGlyphIsA
+permaCodeColtSafe
+permaCodeColtTunnel
+permaCodeComplexSafeCode
+permaCodeConveyor
+permaCodeDeliveryBooth
+permaCodeFireworksContainer
+permaCodeGenerationDay
+permaCodeLetDieAndRetry
+permaCodeNuke
+permaCodeOutOfJuiceTurretRoom
+permaCodeSailorSafe
+permaCodeSecretLoveEntry
+permaCodeSecretLoveSafe
+permaCodeSerialKiller
+permaCodeSmokingContestGuest1
+permaCodeSmokingContestGuest2
+permaCodeSmokingContestHost
+permaCodeSpiesHQFirst
+permaCodeSpiesHQSecond
+permaCodeSpiesHQThird
+permaCodeSpyHideoutIsland
+permaCodeSpyHideoutUpper
+permaCodeSpyHideoutWharf
+permaCodeStatuetteSafe
+permaCodeTreasureQuest1stLockCode
+permaCodeTreasureQuest2ndLockCode
+permaCodeTreasureQuest3rdLockCode
+permaCodeTreasureQuestLocationNumbers
+permaCodeTumblerPowerStation
+permaCodeTunnelHangars
+permaCodeUCSouthGates
+permaCodeWbShutdown
+permaCodeWenjieOffices
+permaNukeWiresColors
+visitorColtEncountered02
+visitorColtEncounteredIsland
+visitorColtEncounteredUC
+visitorColtEncounteredWharf
+campaign.tutorial
+firstAssassinationDone
+infusionDoneOnce
+infusionTransition
+peeingGuyHasBeenKilled
+pickedUpTodoListNote
+campaign.tutorial02
+finished
+cannonmanvar
+batterystate
+outsiderskilledbeforeend
+charlieGames
+automaton
+giftHunt
+madamK
+moxie
+wakeUpChallenge
+colt.oneliners
+coltAntBunkerFMSaid
+coltDiscoversWasteDisposal
+coltEnterJulOffice1Played
+coltEnterJulOffice2Played
+coltGarageNoteReactUC
+coltKilledArmoredOnce
+coltKilledArmoredTwice
+coltKilledTargetEndLevel
+coltLoopBreakIndex
+coltOpenedHorizonAtLeastOnce
+coltReactHorizonLine0Said
+coltReactHorizonLine1Said
+coltReactHorizonLine2Said
+coltReactHorizonLine3Said
+coltReactHorizonLine4Said
+coltRead1stPartFrankOttoMinicom
+coltReadGarbageBackgroundNote
+coltRocketCarReact
+coltRocketCarReactLine2Said
+coltRocketCarReactLine3Said
+coltSeeGarbageCollector
+colt2bit
+coltPickedUpAleksisDoll
+coltTriedWrongOnes
+coltOneLiners
+aleksisCarry
+aleksisDel
+aleksisDiscard
+aleksisFind
+aleksisPickup
+aleksisRepeat
+aleksisReturn
+charlieInv
+colt2bitGotRecording
+colt2bitInteractRec
+coltCantInteract
+coltCharlieBlinks
+coltCharlieChase01
+coltCharlieChase02
+coltGoodbye
+coltInviteDone1
+coltInviteDone2
+coltInviteDone3
+coltLeavingAfterFlee
+coltNewCommands
+coltReturnReopenChoice
+coltRocketFire
+coltSaferoomCyberSys
+coltWorkshopBurnt
+coltWristbandDoor
+evac
+heard2bitFirstTime
+juliannaInv
+rocket
+coltOneLinersGuidedTour
+coltGT2directions
+coltGT2meetVisionaries
+coltGT2picture
+coltGT2problemSolver
+coltGT2safe
+coltGT2segueGT3
+coltGT2uptight
+coltGT2whoFrank
+coltGT5lockReact
+coltGT5noteReact
+coltGT5reactWin
+coltGT5safeReact
+coltGT7picture
+coltGT7reactLPP
+coltGTPickupUmberto
+vceGT7
+coltOneLinersGuidedTourAnt
+coltGT3findbattery
+coltGT3findswitch
+coltGT3interactswitch
+coltGT3reacspkegor
+coltGT3reacwall
+coltGT3segueGT4
+coltOneLinersGuidedTourIsl
+coltGT4frankmusic
+coltGT4hackfeedback
+coltGT4officeenter
+coltGT4portrait
+coltGT4security
+coltGT4segueGT5
+coltOneLinersUC4
+coltAleksisDead
+coltAleksisInvitation
+coltAleksisMusicDead
+coltAnonAleksis
+coltAnonBeerTaps
+coltAnonBouncers
+coltAnonChocolateBeer
+coltAnonGrinder
+coltAnonMasks
+coltAnonMeat
+coltAnonStatue
+coltAnonTestAlive
+coltAnonTestDead
+coltCorrectInputMusic
+coltLanaSigEquipFinished
+coltMusicTheOne
+coltRakFmSeven
+coltReactDancearea
+coltRocketCar
+coltSawDanceLaunchpad
+coltSawLaunchpad
+coltSawRoomLaunchpad
+coltStayInLoop
+coltDebatedJul
+isColtReturnFirst
+peaceFulEnd
+conman.action.antenna01
+egonDeviceTurnedOff
+greenPodCameraBroken
+lanaPickedUpByPlayer
+lightExperimentCrankPlugged
+lightExperimentFlaskBroken
+lightExperimentFlaskEmpty
+ligthExperimentStatus
+powerDestination
+refillerBroken
+wakeUpChallengeSucceeded
+conman.action.island01
+coltHasLeftWithWristband
+conman.action.island02
+coltKilledCollectorInIsland2
+nukeHasExploded
+conman.action.island03
+secretLoveCharlieDrowned
+secretLoveFiaDrowned
+conman.action.upperCity01
+allPowerBoxesDestroyed
+artElecricBoxDestroyed
+artNPCkilled
+brokenSouthGatesElectricBox
+diggersNotKilled
+hammeringGuyKilled
+killDrunkNPC
+moxieHacked
+noSmokingContest
+openedSouthGates
+scDoorOpened
+smokingPoisonNotAtChair
+treasureQuestCabinetOpened
+treasureQuestRewardConsumed
+conman.action.upperCity02
+crankWheelPlugged
+playerSelectedRightInvitation
+playerSelectedWrongInvitation
+playerSelectedWrongInvitationNbr
+snipersKilled
+conman.action.upperCity03
+candyTrapActivated
+cannonManFellOnWharf
+cannonManStuck
+concertSuffocate
+moxieWonandPlayerSpotted
+smokinContestGimpKilled
+smokingContestHostKilled
+conman.action.upperCity04
+gtJuliannaHasBeenKilled
+gtJuliannaHasBeenKilledDuringPreviousLoop
+conman.action.wharf01
+dryDockButtonWasPushed
+harrietIsKilled
+playerHasTrappedFireworks
+playerMissedSabotage
+sacrificedIsKilled
+sailorwaskilled
+singerIsKilled
+suicidalIslanderDiesBeforeDusk
+conman.action.wharf03
+amadorKilledInHisWorkshop
+ldarBatteryUnplugged
+ldarPlayerTouchedLaserTrap
+pickRexlyWillRememberTheConversation
+smokingContestGuest1Killed
+smokingContestGuest2Killed
+conman.action.world
+aleksisHasBeenKilled
+aleksisHasBeenKilledDuringPreviousLoop
+coltFinishedDay2Tutorial
+coltHasBeenKilled
+coltHasBeenKilledDuringPreviousLoop
+deliriumMachineExplodedDuringPreviousLoop
+deliveriesHasBeenPlugged
+deliveryLocationChoosen
+deliveryOrderPeriod
+deliveryOrderRetreived
+egonHasBeenKilled
+egonHasBeenKilledDuringPreviousLoop
+fiaHasBeenKilled
+fiaHasBeenKilledDuringPreviousLoop
+finalLoopReady
+foundHavocDuringGT
+foundKarnesisDuringGT
+foundShiftDuringGT
+frankHasBeenKilled
+frankHasBeenKilledDuringPreviousLoop
+guidedTourDay2Started
+harrietHasBeenKilled
+harrietHasBeenKilledDuringPreviousLoop
+joelHasBeenKilled
+joelHasBeenKilledDuringPreviousLoop
+juliannaHasBeenKilled
+juliannaHasBeenKilledDuringPreviousLoop
+modalTutorialPostGTComplete
+modalTutorialPostPrologueComplete
+modalTutorialPostSlabInfusion
+modalTutorialPostUbiquityAnyOutcome
+modalTutorialPostUbiquitySuccess
+modalTutorialTimeSkip
+modalTutorialTimeSkipFailCounter
+oneLoverDrownedDuringPreviousLoop
+wenjieHasBeenKilled
+wenjieHasBeenKilledDuringPreviousLoop
+conman.state.antenna
+aleksisInvitation
+flaskLocation
+greenPodCameraBrokenState
+isLanaInMachine
+leCrankPlugged
+powerIsBack
+wenjieKilled
+conman.state.island
+atLeastOneDrownedLover
+charlieGoesToSecretLove
+coltSabotagedTheGasSystem
+coltWearsAWristband
+fiaGoesToSecretLove
+islandHasExploded
+sailorcomestoisland
+secretLoveCodeCharlieKnown
+secretLoveCodeFiaKnown
+secretLoveIsAvailable
+conman.state.menu
+infusedHilde
+infusedRoxanne
+infusedSylvie
+infusedUma
+resultScreenNoColt
+conman.state.upperCity
+artElectricBoxIsDestroyed
+artNPCwasKilled
+cannonManStillThere
+charlieGarageOpened
+crankWheelInPlace
+drunkNPCbottleCount
+drunkNPCwasKilled
+egonIsAtParty
+fireworksContainerIsKnown
+juliannaAppartmentIsOpened
+moxieFirstFloorEmptied
+moxieHasBeenAmbushed
+npcTrappedByCandy
+planksWereBuilt
+playerKnowsAboutRocketPassNote
+playerKnowsAboutTooBitMemory
+scDoorUnlocked
+smokingContestGimpIsAlive
+smokingContestGuest1IsAlive
+smokingContestGuest2IsAlive
+smokingContestHostIsAlive
+snipersPlanChosen
+someSnipersHaveBeenKilled
+southGatesPowerOff
+southGatesProperlyOpened
+theArtistLettersCount
+treasureQuestCabinetAlreadyOpened
+treasureQuestRewardIsEmpty
+trinketInDaBubble
+twoBitIsHacked
+uc4TurretCount
+wallIsDug
+wenjieIsAtParty
+workshopIsBurnt
+conman.state.wharf
+amadorSurvivedSacrifice
+amadorSurvivedWorkshop
+cannonManIsOnWharf
+collectorIsInWharf
+drinkingGamePlayerNotDead
+dryDockGatesOpened
+egonGuardsAreHere
+fireworkBehaviour
+fireworksContainerCodeIsKnown
+franklaunchthefirework
+ldarKeypadIsStillUnavailable
+ldarTrapIsStillPowered
+maskWorkshopIsOpen
+pickRexlyIsAway
+secretLoveCodeSegue
+sewerCodeIsKnown
+suicidalCannisterHasLeaked
+suicidalIslanderIsAlreadyDead
+theSacrificesContinue
+theSingerIsMakingProgress
+conman.state.world
+antennaIsPlayable
+finalLoopBegun
+frankIsDeadSinceTheMorning
+islandIsPlayable
+upperCityIsPlayable
+wharfIsPlayable
+currentMap
+currentReprise
+isFirstReprise
+isSecondReprise
+currentTimemasters
+areAllTimeMastersDead
+numberOfTimemastersDeadInMap
+deathDaySuit
+listOfDeadNaked
+drunkGuyUpper
+isNormalTrigger
+egorSecuritySystem
+leverDown
+powerUnitDestroyed
+encounter_selector
+enum_selection
+map_selection
+hunter.progression
+assassination
+bigStreak
+boobyTrapped
+brutality
+consecutiveWins
+coward
+creative
+damage
+died
+eatThat
+exoKill
+exploded
+extremeBrutality
+forced
+fullPowered
+goodActor
+guerilleros
+hugeStreak
+immortal
+inflictedHeadshotOnce
+inflictedHeadshotThrice
+inflictedHeadshotTwice
+killedColt
+killedColtOnce
+killedColtThrice
+killedColtTwice
+killedColtWhileSliding
+killedColtWithHandgun
+killedColtWithKick
+killedColtWithKickThrice
+killedColtWithMachete
+killedColtWithMine
+killedColtWithMineOnce
+killedColtWithMineTwice
+killedColtWithRifle
+killedColtWithShotgun
+killedColtWithSword
+killedColtWithUzi
+killedColtWithinAMinute
+lastDamageScore
+linkedToMyFist
+masterOfPuppet
+militiaKill
+niceStreak
+nothingSuperflous
+nothingSuperfluous
+skyIsTheLimit
+skyIsTheLimitOverdrive
+sonicBoom
+streak
+survivedFiveMinutes
+survivedTenMinutes
+survivedThreeMinutes
+switched
+totalDefeats
+totalWins
+trapped
+tripped
+unlockedFeats
+unscathed
+winNoWeaponEquipped
+hunter.progression.bank
+julOneLinersUC4
+julAnonMeat
+julAnonStatue
+julAnonTest
+maps.antenna.ant3ColtOneLiners
+coltHarvestTimeOnce
+coltPlugHarvester
+coltReactWenjieFound
+coltReadsResiddumNotesOnce
+coltWenjieFoundOnce
+coltWenjieFoundTwice
+maps.antenna.hildeUserVar
+hildeObtained
+lanaObtainedDuringGt
+maps.antenna.wenjieUserVar
+flaskBroken
+flaskEmpty
+wenjieKilledOnce
+maps.antenna.wenjiesLightTransmission
+closestWenjieNpcs
+killedWenjie
+maps.island.island02
+secretlovepaintingsfound
+maps.island.island03
+secretlove.coltOneLinerColtBrokenWindow
+secretlove.coltOneLinerColtRadioDisabledDone
+secretlove.stringerdeleriumentrydone
+secretlove.stringerdiscoverbunkerdone
+secretlove.stringerdiscoverrelationshipdone
+secretlove.stringermachinecodedone
+secretlove.stringertargetsspotteddone
+maps.tutorial.tutorialProgress
+breakLoopFMSeen
+breakLoopFMSeenSecond
+breakitalreadyFMSeen
+breakloopbeachfm
+coltEnters0451
+coltLeavesKeypad
+coltListenedFrankShow
+coltPickedUpPostcard
+coltradioloop2Completed
+coltradioloopCompleted
+enterColtHutCompleted
+enterColtHutGTCompleted
+firstdeathwakeupCompleted
+firstknowledgerecieved
+firstwakeupCompleted
+guidetourwakeupCompleted
+imptutorialCompleted
+imyouFMSeen
+infusionwakeupCompleted
+interactVisionaryBoardFirstTime
+interactVisionaryBoardGT
+juliannaSpeakerCompleted
+juliannabeachfm
+kicktutorialCompleted
+killingIslanderCompleted
+killinggroupofislandersCompleted
+killthevisionariesFMSeen
+lookedatVisionaryboard
+pickedUpHackingtoolPostUC4
+pickedUpMachete
+pickedUpTrinket
+pickeduphackingtoolsecondloop
+picksUpGunCompleted
+picksUpHackingmajigCompleted
+rememberFMSeen
+secondwakeupCompleted
+visitorcolteventCompleted
+whoareyoufmSeen
+youknowthecodeFMSeen
+midnightSealSystem
+actCompleted
+briefIsInQuarantine
+briefQuarantineCounter
+briefQuarantineTimeValue
+chatterEarlyCategoryIsNotSeal
+chatterEarlyIsInQuarantine
+chatterEarlyQuarantineCounter
+chatterEarlyQuarantineTimeValue
+chatterEarlySealSystem
+chatterLaterCategoryIsNotSeal
+chatterLaterIsInQuarantine
+chatterLaterQuarantineCounter
+chatterLaterQuarantineTimeValue
+chatterLaterSealSystem
+convo3pDeathByTrargetIsNotSeal
+convoBriefAlexsisIsNotSeal
+convoBriefCharlieIsNotSeal
+convoBriefEgorIsNotSeal
+convoBriefFiaIsNotSeal
+convoBriefFrankIsNotSeal
+convoBriefHarrietIsNotSeal
+convoBriefWenjieIsNotSeal
+convoChoke1930IsNotSeal
+convoChokeAeon2IsNotSeal
+convoChokeAeonIsNotSeal
+convoChokeColtHistoryIsNotSeal
+convoChokeFatherIsNotSeal
+convoChokeGlDiscoveryIsNotSeal
+convoChokeGlLateIsNotSeal
+convoChokeLppIsNotSeal
+convoChokeSlabsIsNotSeal
+convoColtMotivationIsNotSeal
+convoDaughter01IsNotSeal
+convoDaughter02IsNotSeal
+convoDeathGenericIs1NotSeal
+convoEndChickenIsNotSeal
+convoEndDumbIsNotSeal
+convoEndHalfDumbIsNotSeal
+convoEndRuthlessIsNotSeal
+convoEndStayIsNotSeal
+convoFirstDeathByJulIsNotSeal
+convoFirstNonTargetMissionIsNotSeal
+convoFrankMusicIsNotSeal
+convoGlAntennaIsNotSeal
+convoGlIslandFailIsNotSeal
+convoGlIslandIsNotSeal
+convoGlUpperFailIsNotSeal
+convoGlUpperIsNotSeal
+convoGlobalDaughterIsNotSeal
+convoGtPostInfusionIsNotSeal
+convoGuidedTourAnt2IsNotSeal
+convoGuidedTourIsl3IsNotSeal
+convoGuidedTourUc1IsNotSeal
+convoGuidedTourUc4IsNotSeal
+convoJulKillIsNotSeal
+convoKilledAlexsisIsNotSeal
+convoKilledCharlieIsNotSeal
+convoKilledEgorIsNotSeal
+convoKilledFiaAndCharlieIsNotSeal
+convoKilledFiaIsNotSeal
+convoKilledFrankIsNotSeal
+convoKilledHarrietIsNotSeal
+convoKilledTarget3pTimesIsNotSeal
+convoKilledWenjieIsNotSeal
+convoLeftTargetMissionIsNotSeal
+convoPickRexlyFinishIsNotSeal
+convoSecondDeathJulKillIsNotSeal
+convoSerialKillerIsNotSeal
+convoTakePowerBackFinishIsNotSeal
+convoTheHuntCompleteIsNotSeal
+convocarrierstearsIsNotSeal
+daughterConvoAlreadyPlayed
+globalChatterIsInQuarantine
+globalChatterQuarantineCounter
+globalChatterQuarantineTimeValue
+globalRadioCallIsInQuarantine
+globalRcallQuarantineCounter
+globalRcallQuarantineTimeValue
+isFirstDayPostGuidedTour
+isNextDayAfterCompletedFourLeads
+isSameDayPostGuidedTour
+killedIsInQuarantine
+killedQuarantineCounter
+killedQuarantineTimeValue
+legacyCategoryIsNotSeal
+pickrexlyDoneOnce
+playerDeathByEnvironmentCount
+playerDeathByEternalistCount
+playerDeathByHunter
+playerLeavesMissionWithNoKillTarget
+playerMeetHisDouble
+serialKillerDoneOnce
+specialCategoryIsNotSeal
+storyCategoryIsNotSeal
+takeThePowerBackDoneOnce
+minitelProperties
+noteRead
+oneLinersAntenna
+coltEgorAsylumSaid
+coltLeaveNoteHuntPlayed
+permaCyberJoel
+charlieInvUsedAlready
+counterSinceLastVisit
+evacuationUsedAlready
+ignitionFailedOnce
+ignitionUsedAlready
+joelDeathCount
+julesInvUsedAlready
+lastVisitDayWasThe
+playerLoggedForTheXXXTime
+playerPassedTheGate
+playerSelectedCharlie
+playerSelectedEvac
+playerSelectedIgnition
+playerSelectedJuliana
+talkedWith2BitOnce
+talkedWith2BitTwice
+todayVisitDayIsThe
+windowsBroken0
+windowsBroken11
+windowsBroken12
+windowsBroken2
+windowsBroken3
+playItAgain
+radioCallPickup
+noteAmiraObitAlreadyPickup
+noteAmiraPreflightAlreadyPickup
+noteAmiraPregnancyAlreadyPickup
+tapeColtJoinAeonAlreadyPickup
+tapeHuntBunkerWharfHUDNotificationNeeded
+tapeRakLaunchAlreadyPickup
+radioCallRules
+alexsisIsDead
+charlieIsDead
+deahCountToJul
+deathCountToAlexsis
+deathCountToCharlie
+deathCountToEgor
+deathCountToFia
+deathCountToFrank
+deathCountToHarriet
+deathCountToWenjie
+egorActCompletedOnce
+egorIsDead
+fiaIsDead
+fireworkActCompletedOnce
+frankDiedDuringFirework
+frankIsDead
+harrietIsDead
+infusionActCompletedOnce
+julIsDead
+numberOfMissions
+playerCommitSuicide
+playerHasTalkWithJul
+radioCallIsPlaying
+rakPasswordRecover
+secretLoveActCompletedOnce
+slabIsUpgraded
+stayInTheLoop
+thehuntActCompletedOnce
+wenjieActCompletedOnce
+wenjieIsDead
+rocketcarDoorProperties
+firstTimeUsingMicrophone
+firstTimeUsingMicrophone2
+julRocketCarUnknownIndexesUsed
+passwordIndexes
+tumblerCodeMdntPlayed
+secretLoveProgress
+foundCharliePhoto
+foundFiaPhoto
+smokingContestProperties
+guest1InvitationFound
+guest2InvitationFound
+smokingContestKeypad1CodeKnown
+smokingContestKeypad2CodeKnown
+smokingContestKeypad3CodeKnown
+stingers
+ceremonyDiscover
+departedHideout
+discoverLetDieRetry
+discoverLilasApartement
+fireworksExplodes
+openSecretLoveSafe
+sabotageFireworks
+savedPick
+stingersAntenna
+egorLabsExploredStinger
+infusionDiscovered
+powerBackStinger
+tidevarvStationExploredStinger
+tidevarvStationOpenedStinger
+stingersIsland
+stingerdiscoveryboathouse
+stingerdiscoverycoltbooth
+stingerdiscoverydeparted
+stingerdiscoverydepartedarchive
+stingerdiscoverywbsecurity
+stingerdiscoverywbsewer
+stingergetclasspath
+stingersUpperCity
+aleksisGrinderStinger
+anonymousStinger
+coltApartmentStinger
+firstTalkWith2Bit
+juliannaApt
+libraryStinger
+moxieStinger
+rakDoorStinger
+rocketCarStinger
+twoBitDiscovery
+workshopStinger
+yasenStationStinger
+streetspeakersconditions
+isFirstHunterSpawn
+numbersOfTargetDead
+tapePickupReac
+coltLogisticsReac
+coltScheduleReac
+tradeAutomatonUserpropertyset
+automatonPowered
+crankReference
+haveAll
+haveCrank
+haveMask
+haveTurret
+headReference
+turretIsMagicSuppressionDevice
+upperAntenna
+isPlayerInUpperAntenna
+upperAntennaStingers
+arrivingAtJul
+coltStandUp
+enteringLittleOffice
+upperGuidedTour
+coltGT2Complex
+coltReactCharlieCall
+tookLilasPicture
+TimeEssence
+m_currency
+Tutorials
+tutorials
+name
+read
+timesShown
+unlockOrder
+videoTutorialsUnlocked
+mapState
+entities
+state
+cpnt
+step
+usable
+nextState
+safeCrankWheel
+hasCrankWheel
+isCrankWheelLocked
+locked
+mapName
+numVisit
+removedEntities

@@ -1,0 +1,28 @@
+# build artifacts / local sources
+LINUX/ooz_src/
+LINUX/build/
+LINUX/kdec
+LINUX/*.o
+
+# local working files
+*.tmp.json
+mio.json
+nuevo.dloop
+new.dloop
+
+# proprietary DLLs
+WINDOWS/oo2core*.dll
+WINDOWS/*.dll
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# local saves
+MINE.dloop
+*.dloop
+
+# local save folders / caches
+LINUX/SAVE/
+SAVE/
+__pycache__/
