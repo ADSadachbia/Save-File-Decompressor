@@ -70,13 +70,13 @@ python3 dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
 #    Only change values.
 
 # 5) Repack (uses the original save as the header/base)
-python3 dloop_tool.py pack mio.json mio.dloop new.dloop
+python3 dloop_tool.py pack mio.json mio.dloop save.dloop
 
 # 6) Verify
-python3 dloop_tool.py verify new.dloop
+python3 dloop_tool.py verify save.dloop
 ```
 
-Then copy `new.dloop` back to your save folder as `save.dloop` **with the game closed**.
+Then copy `save.dloop` back to your save folder as `save.dloop` **with the game closed**.
 
 ---
 
@@ -112,13 +112,13 @@ python dloop_tool.py set mio.json permaCodeColtTunnel 0 4 5 1
 #    Only change values.
 
 # 5) Repack (uses the original save as the header/base)
-python dloop_tool.py pack mio.json mio.dloop new.dloop
+python dloop_tool.py pack mio.json mio.dloop save.dloop
 
 # 6) Verify
-python dloop_tool.py verify new.dloop
+python dloop_tool.py verify save.dloop
 ```
 
-Then copy `new.dloop` back to your save folder as `save.dloop` **with the game closed**.
+Then copy `save.dloop` back to your save folder as `save.dloop` **with the game closed**.
 
 ---
 
@@ -129,7 +129,7 @@ Then copy `new.dloop` back to your save folder as `save.dloop` **with the game c
 | `unpack <save.dloop> <out.json>` | Decompresses the save into an editable JSON file |
 | `get <save.json> <field>` | Prints the value of a field |
 | `set <save.json> <field> <v1> <v2> ...` | Replaces a numeric/boolean field value (same value count required) |
-| `pack <save.json> <base.dloop> <new.dloop>` | Repacks JSON into a valid `.dloop` using the base save's header |
+| `pack <save.json> <base.dloop> <save.dloop>` | Repacks JSON into a valid `.dloop` using the base save's header |
 | `verify <save.dloop>` | Checks header checksum and confirms the payload decompresses |
 
 ## Notes
