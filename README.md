@@ -54,7 +54,7 @@ This clones `ooz` at a pinned commit and compiles a small `kdec` binary used by 
 ### Usage
 ```bash
 # 1) Work on a copy
-cp $HOME/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/Saved Games/Arkane Studios/Deathloop/base/savegame/YourAccountID/SLOT01/save.dloop"
+cp ~/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/Saved Games/Arkane Studios/Deathloop/base/savegame
  mio.dloop
 
 # 2) Unpack to editable JSON
