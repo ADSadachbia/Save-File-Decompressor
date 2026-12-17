@@ -76,7 +76,7 @@ python3 dloop_tool.py pack mio.json mio.dloop save.dloop
 python3 dloop_tool.py verify save.dloop
 ```
 
-Then copy `save.dloop` back to your save folder as `save.dloop` **with the game closed**.
+Then copy `save.dloop` back to your save folder **with the game closed**.
 
 ---
 
