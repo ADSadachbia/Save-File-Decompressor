@@ -8,7 +8,7 @@ Herramienta para abrir, editar y volver a empaquetar guardados .dloop de Deathlo
   python3 dloop_tool.py pack    save.json   save.dloop  nuevo.dloop         # empaqueta usando save.dloop de base
   python3 dloop_tool.py verify  nuevo.dloop                                  # comprueba que es válido
 
-Requiere haber ejecutado antes ./setup.sh (crea el programa 'kdec').
+Requiere haber ejecutado antes ./build_decoder.sh (crea el programa 'kdec').
 Trabaja siempre sobre copias: no modifica el .dloop original.
 """
 import sys, os, re, struct, hashlib, subprocess, json
@@ -25,7 +25,7 @@ def read_header(d):
     return struct.unpack("<I", d[0x54:0x58])[0]      # tamaño descomprimido
 
 def decode(path, unpacked, out):
-    if not os.path.exists(KDEC): sys.exit("Falta 'kdec'. Ejecuta primero ./setup.sh")
+    if not os.path.exists(KDEC): sys.exit("Falta 'kdec'. Ejecuta primero ./build_decoder.sh")
     r = subprocess.run([KDEC, path, str(HDR), str(unpacked), out], capture_output=True, text=True)
     return r.stdout.strip()
 
