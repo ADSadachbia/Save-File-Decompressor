@@ -14,7 +14,7 @@ A `.dloop` save contains a small header and a Kraken/Oodle-compressed JSON paylo
 Both versions share the same commands and the same save format.
 
 ---
-### Windows save location
+### Windows Save Location
 Paste this path into File Explorer (works for any Windows user):
 
 ```text
@@ -22,7 +22,7 @@ Paste this path into File Explorer (works for any Windows user):
 ```
 Inside you will find `<account-id>/SLOT01/save.dloop` (the id may vary).
 
-### Linux (Steam / Proton) save location
+### Linux (Steam / Proton) Save Location
 Paste this path into your file manager (works for any Linux user):
 
 ```text
