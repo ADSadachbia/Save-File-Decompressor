@@ -57,7 +57,7 @@ This clones `ooz` at a pinned commit and compiles a small `kdec` binary used by 
 cp "$HOME/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/Saved Games/Arkane Studios/Deathloop/base/savegame/<account-id>/SLOT01/save.dloop" mio.dloop
 
 # 2) Unpack to editable JSON
-python3 LINUX/dloop_tool.py unpack mio.dloop mio.json
+python3 dloop_tool.py unpack mio.dloop mio.json
 
 # 3) Inspect a field
 python3 LINUX/dloop_tool.py get mio.json permaCodeColtTunnel
@@ -99,7 +99,7 @@ Place `oo2core_*_win64.dll` next to `WINDOWS\dloop_tool.py`, or set the `OODLE_D
 copy "%USERPROFILE%\Saved Games\Arkane Studios\Deathloop\base\savegame\<account-id>\Slot1\save.dloop" mio.dloop
 
 # 2) Unpack to editable JSON
-python WINDOWS\dloop_tool.py unpack mio.dloop mio.json
+python dloop_tool.py unpack mio.dloop mio.json
 
 # 3) Inspect a field
 python WINDOWS\dloop_tool.py get mio.json permaCodeColtTunnel
