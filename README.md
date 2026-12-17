@@ -38,7 +38,8 @@ This clones `ooz` at a pinned commit and compiles a small `kdec` binary used by 
 ### Usage
 ```bash
 # 1) Work on a copy
-cp /path/to/save.dloop mio.dloop
+cp $HOME/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/Saved Games/Arkane Studios/Deathloop/base/savegame/YourAccountID/SLOT01/save.dloop"
+ mio.dloop
 
 # 2) Unpack to editable JSON
 python3 LINUX/dloop_tool.py unpack mio.dloop mio.json
@@ -80,7 +81,7 @@ Place `oo2core_*_win64.dll` next to `WINDOWS\dloop_tool.py`, or set the `OODLE_D
 ### Usage (Command Prompt / PowerShell)
 ```powershell
 # 1) Work on a copy
-copy "C:\path\to\save.dloop" mio.dloop
+copy "%USERPROFILE%\Saved Games\Arkane Studios\Deathloop\base\savegame\YourAccountID\Slot1\save.dloop" mio.dloop
 
 # 2) Unpack to editable JSON
 python WINDOWS\dloop_tool.py unpack mio.dloop mio.json
