@@ -14,6 +14,22 @@ A `.dloop` save contains a small header and a Kraken/Oodle-compressed JSON paylo
 Both versions share the same commands and the same save format.
 
 ---
+### Windows save location
+Paste this path into File Explorer (works for any Windows user):
+
+```text
+%USERPROFILE%\Saved Games\Arkane Studios\Deathloop\base\savegame
+```
+Inside you will find `<account-id>/SLOT01/save.dloop` (the id may vary).
+
+### Linux (Steam / Proton) save location
+Paste this path into your file manager (works for any Linux user):
+
+```text
+~/.steam/steam/steamapps/compatdata/1252330/pfx/drive_c/users/steamuser/Saved Games/Arkane Studios/Deathloop/base/savegame
+```
+
+Inside you will find `<account-id>/SLOT01/save.dloop` (the id may vary).
 
 ## Linux
 
@@ -122,7 +138,11 @@ Then copy `new.dloop` back to your save folder as `save.dloop` **with the game c
 - The `pack` command writes uncompressed Kraken blocks, so the repacked file may be larger than the original. This is expected and the game accepts it (checksum and structure are valid).
 - The `set` command only works for fields that appear once and contain numeric/boolean values. For anything else, edit the JSON manually.
 - Manual JSON edits: change values only; preserve tabs and do not reformat the document.
-- Save file location varies by platform/store (Steam ID folder). Make sure the game is closed before replacing a save.
+## Save file locations
+
+Close the game before replacing any save.
+
+
 
 ## Credits / legal
 
