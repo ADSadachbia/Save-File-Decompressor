@@ -44,6 +44,7 @@ sudo apt install g++ git python3
 ```
 
 ### Setup (build the decoder once)
+From inside the `LINUX/` folder, run:
 ```bash
 ./setup.sh
 ```
@@ -90,7 +91,7 @@ The Oodle DLL is proprietary and is **not** included in this repository. You can
 - `C:\Program Files (x86)\Steam\steamapps\common\DEATHLOOP\oo2core_*_win64.dll`
 - `C:\Program Files\Epic Games\Deathloop\oo2core_*_win64.dll`
 
-Place `oo2core_*_win64.dll` next to `WINDOWS\dloop_tool.py`, or set the `OODLE_DLL` environment variable to its full path.
+Place `oo2core_*_win64.dll` next to `dloop_tool.py` (in this folder), or set the `OODLE_DLL` environment variable to its full path.
 
 ### Usage (Command Prompt / PowerShell)
 ```powershell
@@ -136,12 +137,6 @@ Then copy `new.dloop` back to your save folder as `save.dloop` **with the game c
 - The `pack` command writes uncompressed Kraken blocks, so the repacked file may be larger than the original. This is expected and the game accepts it (checksum and structure are valid).
 - The `set` command only works for fields that appear once and contain numeric/boolean values. For anything else, edit the JSON manually.
 - Manual JSON edits: change values only; preserve tabs and do not reformat the document.
-## Save file locations
-
-Close the game before replacing any save.
-
-
-
 ## Credits / legal
 
 - Linux decompression is built on [powzix/ooz](https://github.com/powzix/ooz) (open-source Kraken/Oodle decompressor).
