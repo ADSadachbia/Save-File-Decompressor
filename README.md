@@ -45,7 +45,6 @@ sudo apt install g++ git python3
 
 ### Setup (build the decoder once)
 ```bash
-cd LINUX
 ./setup.sh
 ```
 
